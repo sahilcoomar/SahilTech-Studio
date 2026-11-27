@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SahilTech Studio | Custom Websites & Business Software</title>
+  <meta name="description" content="Custom Websites, E-Commerce Stores, aur Billing/Inventory Software for Shops, Restaurants & Businesses. Starting at ₹4,999/-." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+
+    /* Brand Logo Hover Glow Effect */
+    .brand-logo {
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+    .brand-logo:hover {
+      transform: translateY(-1px) scale(1.03);
+      filter: drop-shadow(0 0 12px rgba(79, 70, 229, 0.75)) drop-shadow(0 0 24px rgba(16, 185, 129, 0.45));
+    }
+    .brand-logo:hover .brand-badge {
+      background: linear-gradient(135deg, #4f46e5, #10b981);
+      box-shadow: 0 0 16px rgba(79, 70, 229, 0.9);
+    }
+    .brand-logo:hover .brand-studio-text {
+      color: #10b981;
+      text-shadow: 0 0 12px rgba(16, 185, 129, 0.65);
+    }
+
+    /* Custom Tech Cursor (Desktop Only) */
+    @media (hover: hover) and (pointer: fine) {
+      body, a, button, input, textarea, select {
+        cursor: none !important;
+      }
+      .cursor-dot {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 8px;
+        height: 8px;
+        background-color: #4f46e5;
+        border-radius: 50%;
+        pointer-events: none;
+        z-index: 9999;
+        transform: translate(-50%, -50%);
+        transition: transform 0.1s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      }
+      .cursor-ring {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 36px;
+        height: 36px;
+        border: 2px solid rgba(79, 70, 229, 0.55);
+        border-radius: 50%;
+        pointer-events: none;
+        z-index: 9998;
+        transform: translate(-50%, -50%);
+        transition: width 0.25s ease, height 0.25s ease, border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+      }
+      .cursor-ring.cursor-hover {
+        width: 56px;
+        height: 56px;
+        border-color: #10b981;
+        background-color: rgba(16, 185, 129, 0.14);
+        box-shadow: 0 0 18px rgba(16, 185, 129, 0.5);
+      }
+      .cursor-dot.cursor-hover {
+        background-color: #10b981;
+        box-shadow: 0 0 10px #10b981;
+        transform: translate(-50%, -50%) scale(1.3);
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- Custom Cursor Elements -->
+  <div id="cursorDot" class="cursor-dot hidden md:block"></div>
+  <div id="cursorRing" class="cursor-ring hidden md:block"></div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="brand-logo flex items-center gap-2.5 font-extrabold text-xl tracking-tight text-slate-900 px-2 py-1 rounded-lg">
+        <span class="brand-badge bg-indigo-600 text-white px-2.5 py-1 rounded-md text-sm font-mono transition-all duration-300">&lt;/&gt;</span>
+        <span>SahilTech<span class="brand-studio-text text-indigo-600 transition-colors duration-300">Studio</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#services" class="hover:text-indigo-600 transition">Services</a>
+        <a href="#portfolio" class="hover:text-indigo-600 transition">Solutions</a>
+        <a href="#pricing" class="hover:text-indigo-600 transition">Pricing</a>
+        <a href="#contact" class="hover:text-indigo-600 transition">Contact</a>
+      </nav>
+      <a href="https://wa.me/918409884046?text=Hi%20Sahil%2C%20mujhe%20apne%20business%20ke%20liye%20Website%2FSoftware%20banwana%20hai." target="_blank"
+         class="bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2 rounded-lg shadow-sm transition">
+        WhatsApp Now
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-24 grid md:grid-cols-12 gap-10 items-center">
+      <div class="md:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 bg-indigo-50 text-indigo-700 border border-indigo-100 px-3 py-1 rounded-full text-xs font-semibold">
+          <span>●</span> Custom Web & Software Engineering Studio
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
+          Apne Business Ko Online Laayein — <span class="text-indigo-600">Websites & Custom Software</span>
+        </h1>
+        <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+          Shops, Restaurants, Clinics, Coaching Centers aur Enterprises ke liye fast, mobile-friendly websites aur custom billing/inventory software — bina kisi hidden charge ke.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#pricing" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-3 rounded-lg shadow transition">
+            Packages Dekhein (₹4,999 se)
+          </a>
+          <a href="https://wa.me/918409884046?text=Hi%20Sahil%2C%20mujhe%20Website%20ya%20Software%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank"
+             class="bg-slate-900 hover:bg-slate-800 text-white font-semibold px-6 py-3 rounded-lg transition">
+            Direct WhatsApp Consultation →
+          </a>
+        </div>
+        <div class="pt-3 flex flex-wrap gap-2 text-xs font-medium text-slate-500">
+          <span class="bg-slate-100 px-2.5 py-1 rounded">HTML5 & Tailwind CSS</span>
+          <span class="bg-slate-100 px-2.5 py-1 rounded">JavaScript / Node.js</span>
+          <span class="bg-slate-100 px-2.5 py-1 rounded">Python & Java</span>
+          <span class="bg-slate-100 px-2.5 py-1 rounded">C & SQL / DBMS</span>
+        </div>
+      </div>
+
+      <!-- Highlight Card with Custom Image -->
+      <div class="md:col-span-5">
+        <div class="bg-slate-900 text-white rounded-2xl overflow-hidden shadow-xl border border-slate-800">
+          <div class="relative h-44 w-full overflow-hidden">
+            <img
+              src="https://cdn.pixabay.com/photo/2025/09/09/08/52/design-9824072_1280.jpg"
+              alt="Web Design and Software Development Studio"
+              class="w-full h-full object-cover object-center"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/30 to-transparent"></div>
+            <div class="absolute top-3 left-4 right-4 flex items-center justify-between">
+              <span class="bg-slate-950/80 backdrop-blur text-amber-400 text-xs uppercase tracking-wider font-bold px-2.5 py-1 rounded-full">Limited Launch Offer</span>
+              <span class="bg-emerald-500/90 text-white text-xs px-2.5 py-1 rounded-full font-semibold">100% Custom Code</span>
+            </div>
+          </div>
+
+          <div class="p-6 sm:p-8 pt-4 space-y-5">
+            <div>
+              <p class="text-slate-400 text-sm">Business Website Starting At</p>
+              <p class="text-4xl font-extrabold text-white mt-1">₹4,999<span class="text-base font-normal text-slate-400">/- only</span></p>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-300 border-t border-slate-800 pt-4">
+              <li>✔ Modern & Mobile-Responsive Design</li>
+              <li>✔ Direct WhatsApp Order & Inquiry Button</li>
+              <li>✔ Google Maps Location & SEO Ready</li>
+              <li>✔ Custom Billing & Database Systems Available</li>
+              <li>✔ Direct Developer Support (No Middlemen)</li>
+            </ul>
+            <a href="#contact" class="block text-center bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold py-3 rounded-lg transition">
+              Book Your Project Today →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Metrics Strip -->
+  <section class="bg-slate-900 text-white py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+      <div>
+        <p class="text-2xl sm:text-3xl font-extrabold text-indigo-400">100%</p>
+        <p class="text-xs sm:text-sm text-slate-300 mt-1">Hand-Coded & Custom</p>
+      </div>
+      <div>
+        <p class="text-2xl sm:text-3xl font-extrabold text-emerald-400">&lt;1.2s</p>
+        <p class="text-xs sm:text-sm text-slate-300 mt-1">Fast Loading Speed</p>
+      </div>
+      <div>
+        <p class="text-2xl sm:text-3xl font-extrabold text-amber-400">24/7</p>
+        <p class="text-xs sm:text-sm text-slate-300 mt-1">WhatsApp Lead Integration</p>
+      </div>
+      <div>
+        <p class="text-2xl sm:text-3xl font-extrabold text-sky-400">Direct</p>
+        <p class="text-xs sm:text-sm text-slate-300 mt-1">Founder & Developer Support</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-20">
+    <div class="max-w-2xl mb-12">
+      <p class="text-indigo-600 font-bold text-xs uppercase tracking-wider">Our Core Services</p>
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-1">Har Business Ke Liye Complete Digital Solutions</h2>
+      <p class="text-slate-600 mt-2 text-sm sm:text-base">Chahe aapki local dukaan ho, restaurant ho, ya transport/agency office — hum aapki zaroorat ke hisaab se website aur software banate hain.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+        <div class="w-10 h-10 bg-indigo-50 text-indigo-600 rounded-lg flex items-center justify-center font-bold mb-4">01</div>
+        <h3 class="font-bold text-lg text-slate-900">Shop & Business Websites</h3>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">Showrooms, clinics, coaching centers, salons aur local services ke liye clean aur trustworthy websites.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+        <div class="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-lg flex items-center justify-center font-bold mb-4">02</div>
+        <h3 class="font-bold text-lg text-slate-900">Restaurant & E-Commerce</h3>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">Digital menu, product catalog, aur direct WhatsApp ordering system taaki customers bina commission ke order karein.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+        <div class="w-10 h-10 bg-amber-50 text-amber-600 rounded-lg flex items-center justify-center font-bold mb-4">03</div>
+        <h3 class="font-bold text-lg text-slate-900">Custom Billing & SQL Software</h3>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">Python, Java, C, aur SQL/DBMS par bana custom billing, stock inventory, aur khata management software.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+        <div class="w-10 h-10 bg-sky-50 text-sky-600 rounded-lg flex items-center justify-center font-bold mb-4">04</div>
+        <h3 class="font-bold text-lg text-slate-900">Google Maps & Redesign</h3>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">Purani slow websites ko modern fast design mein upgrade karna aur local Google search visibility badhana.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solutions / Portfolio Showcase -->
+  <section id="portfolio" class="bg-white border-y border-slate-200 py-16 md:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-12">
+        <p class="text-indigo-600 font-bold text-xs uppercase tracking-wider">What We Build</p>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-1">Ready-To-Build Business Systems</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">Aapke business type ke hisaab se hum yeh systems turant customize karke deploy kar sakte hain.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="p-6 rounded-xl border border-slate-200 bg-slate-50 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-indigo-600 uppercase">01 • Restaurant & Cloud Kitchen</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-1">Direct WhatsApp Food Ordering System</h3>
+            <p class="text-sm text-slate-600 mt-2">Customers QR scan karke ya link kholkar menu dekhte hain, items cart mein add karte hain, aur order seedha aapke WhatsApp par aata hai.</p>
+          </div>
+          <p class="text-xs font-mono text-slate-500 mt-4 pt-3 border-t border-slate-200">Tech: HTML5, Tailwind CSS, JavaScript, WhatsApp API</p>
+        </div>
+
+        <div class="p-6 rounded-xl border border-slate-200 bg-slate-50 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-emerald-600 uppercase">02 • Retail Shop & Wholesale Catalog</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-1">Digital Product Showcase & Inquiry Portal</h3>
+            <p class="text-sm text-slate-600 mt-2">Garments, electronics, hardware ya furniture shops ke liye category-wise product gallery jahan customer ek click mein rate puch sakta hai.</p>
+          </div>
+          <p class="text-xs font-mono text-slate-500 mt-4 pt-3 border-t border-slate-200">Tech: Responsive Web UI, Node.js, SEO Architecture</p>
+        </div>
+
+        <div class="p-6 rounded-xl border border-slate-200 bg-slate-50 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-amber-600 uppercase">03 • Custom Enterprise & Transport Software</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-1">Billing, Inventory & Daily Log Management</h3>
+            <p class="text-sm text-slate-600 mt-2">Transport offices, agencies, aur traders ke liye daily entries, diesel/expense logs, aur automated invoice generation database system.</p>
+          </div>
+          <p class="text-xs font-mono text-slate-500 mt-4 pt-3 border-t border-slate-200">Tech: Python / Java, SQL / MySQL DBMS, Reporting Engine</p>
+        </div>
+
+        <div class="p-6 rounded-xl border border-slate-200 bg-slate-50 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-sky-600 uppercase">04 • Clinics, Gyms & Coaching Institutes</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-1">Appointment & Student Admission Portal</h3>
+            <p class="text-sm text-slate-600 mt-2">Course details, doctor timings, fee structure, aur online admission/appointment booking form direct WhatsApp notification ke saath.</p>
+          </div>
+          <p class="text-xs font-mono text-slate-500 mt-4 pt-3 border-t border-slate-200">Tech: Custom Frontend, Form Automation, Google Maps</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-20">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <p class="text-indigo-600 font-bold text-xs uppercase tracking-wider">Transparent Pricing</p>
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-1">Har Budget Ke Liye Clear Plans</h2>
+      <p class="text-slate-600 mt-2 text-sm sm:text-base">One-time development charge. Koi hidden monthly fees nahi.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Plan 1 -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-7 flex flex-col justify-between shadow-sm">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Starter Plan</span>
+          <h3 class="text-xl font-bold text-slate-900 mt-1">Local Shop & Business Site</h3>
+          <p class="text-3xl font-extrabold text-slate-900 mt-4">₹4,999 <span class="text-xs font-normal text-slate-500">/ one-time</span></p>
+          <p class="text-xs text-slate-500 mt-1">Best for Shops, Clinics, Salons & Coaching</p>
+          <ul class="mt-6 space-y-3 text-sm text-slate-600 border-t border-slate-100 pt-5">
+            <li>✔ Single-Page Modern Responsive Website</li>
+            <li>✔ Direct WhatsApp & Call Buttons</li>
+            <li>✔ Photo Gallery & Services Section</li>
+            <li>✔ Google Maps Location Integration</li>
+            <li>✔ Free SSL Security & Fast Hosting Setup</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/918409884046?text=Hi%20Sahil%2C%20mujhe%20Starter%20Plan%20(%E2%82%B94%2C999)%20mein%20website%20banwani%20hai." target="_blank"
+           class="mt-8 block text-center bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3 rounded-lg transition">
+          Select Starter Plan
+        </a>
+      </div>
+
+      <!-- Plan 2 (Popular) -->
+      <div class="bg-slate-900 text-white rounded-2xl border-2 border-indigo-500 p-7 flex flex-col justify-between shadow-xl relative">
+        <span class="absolute -top-3 right-6 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full">Most Popular</span>
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">Growth Plan</span>
+          <h3 class="text-xl font-bold text-white mt-1">Multi-Page & E-Commerce</h3>
+          <p class="text-3xl font-extrabold text-white mt-4">₹11,999 <span class="text-xs font-normal text-slate-400">/ one-time</span></p>
+          <p class="text-xs text-slate-400 mt-1">Best for Restaurants, Showrooms & Wholesale</p>
+          <ul class="mt-6 space-y-3 text-sm text-slate-300 border-t border-slate-800 pt-5">
+            <li>✔ Up to 6 Custom Pages + Product Catalog</li>
+            <li>✔ Direct WhatsApp Order Cart System</li>
+            <li>✔ Easy Product/Price Management</li>
+            <li>✔ On-Page Google SEO Optimization</li>
+            <li>✔ 1 Month Free Technical Support</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/918409884046?text=Hi%20Sahil%2C%20mujhe%20Growth%20Plan%20(%E2%82%B911%2C999)%20ke%20baare%20mein%20baat%20karni%20hai." target="_blank"
+           class="mt-8 block text-center bg-indigo-600 hover:bg-indigo-500 text-white font-semibold py-3 rounded-lg transition">
+          Select Growth Plan
+        </a>
+      </div>
+
+      <!-- Plan 3 -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-7 flex flex-col justify-between shadow-sm">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Enterprise & Software</span>
+          <h3 class="text-xl font-bold text-slate-900 mt-1">Custom Software & Web App</h3>
+          <p class="text-3xl font-extrabold text-slate-900 mt-4">₹19,999+ <span class="text-xs font-normal text-slate-500">/ custom</span></p>
+          <p class="text-xs text-slate-500 mt-1">Best for Billing, Inventory & Transport Agencies</p>
+          <ul class="mt-6 space-y-3 text-sm text-slate-600 border-t border-slate-100 pt-5">
+            <li>✔ Custom Billing, Stock & Khata Software</li>
+            <li>✔ Python / Java / Node.js + SQL Database</li>
+            <li>✔ Admin & Staff Role-Based Login</li>
+            <li>✔ Excel / PDF Invoice & Report Export</li>
+            <li>✔ Dedicated Priority Maintenance</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/918409884046?text=Hi%20Sahil%2C%20mujhe%20Custom%20Software%20%2F%20Database%20System%20banwana%20hai." target="_blank"
+           class="mt-8 block text-center bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3 rounded-lg transition">
+          Discuss Software Scope
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct WhatsApp Inquiry Form & Clickable Google Map -->
+  <section id="contact" class="bg-white border-t border-slate-200 py-16 md:py-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-10 items-start">
+      
+      <!-- Left Info + Direct Clickable Google Map -->
+      <div class="md:col-span-5 space-y-4">
+        <p class="text-indigo-600 font-bold text-xs uppercase tracking-wider">Direct Inquiry</p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Apna Project Discuss Karein</h2>
+        <p class="text-sm text-slate-600 leading-relaxed">
+          Apni details bharein aur Submit par click karein — aapka message seedha mere WhatsApp par khul jayega.
+        </p>
+
+        <div class="pt-4 space-y-2.5 text-sm text-slate-700 border-t border-slate-100">
+          <p><strong>Founder & Developer:</strong> Sahil Kumar</p>
+          <p><strong>Phone / WhatsApp:</strong> +91 84098 84046 / +91 91221 08991</p>
+          <p><strong>Email:</strong> sahilcoomar7@gmail.com / karandhanbad321@gmail.com</p>
+          <p>
+            <strong>Location:</strong>
+            <a href="https://www.google.com/maps/search/?api=1&query=Shahid+Chowk+Chirkunda+Dhanbad+Jharkhand+828202" target="_blank" rel="noopener noreferrer"
+               class="text-indigo-600 hover:underline font-medium">
+              Shahid Chowk, Chirkunda, Dhanbad, Jharkhand - 828202 ↗
+            </a>
+          </p>
+        </div>
+
+        <!-- Direct Clickable Google Map Card -->
+        <div class="pt-2">
+          <a href="https://www.google.com/maps/search/?api=1&query=Shahid+Chowk+Chirkunda+Dhanbad+Jharkhand+828202" target="_blank" rel="noopener noreferrer"
+             title="Click to open in Google Maps"
+             class="group block relative rounded-xl overflow-hidden border border-slate-300 shadow-sm hover:border-indigo-500 transition">
+            <iframe
+              src="https://maps.google.com/maps?q=Shahid%20Chowk%20Chirkunda%20Dhanbad%20Jharkhand%20828202&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-44 pointer-events-none"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <div class="bg-slate-900 text-white text-xs font-semibold px-4 py-2.5 flex items-center justify-between group-hover:bg-indigo-600 transition">
+              <span>📍 Shahid Chowk, Chirkunda (828202)</span>
+              <span>Open in Google Maps →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Form: Name, Contact, Address -->
+      <div class="md:col-span-7 bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
+        <form id="whatsappForm" class="space-y-4">
+          <div>
+            <label for="clientName" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Name *</label>
+            <input type="text" id="clientName" required placeholder="Apna pura naam likhein"
+                   class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:border-indigo-600" />
+          </div>
+
+          <div>
+            <label for="clientContact" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Contact Number *</label>
+            <input type="tel" id="clientContact" required placeholder="e.g. +91 98765 43210"
+                   class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:border-indigo-600" />
+          </div>
+
+          <div>
+            <label for="clientAddress" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Address / City *</label>
+            <textarea id="clientAddress" rows="3" required placeholder="Apni shop ya office ka address / shehar likhein"
+                      class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:border-indigo-600"></textarea>
+          </div>
+
+          <button type="submit"
+                  class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-lg shadow transition">
+            Submit & Open WhatsApp →
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/918409884046?text=Hi%20Sahil%2C%20mujhe%20Website%20ya%20Software%20ke%20baare%20mein%20baat%20karni%20hai." target="_blank"
+     aria-label="Chat on WhatsApp"
+     class="fixed bottom-5 right-5 z-50 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-4 py-3 rounded-full shadow-lg flex items-center gap-2 text-sm transition">
+    <span>💬 WhatsApp</span>
+  </a>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-8 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>© 2026 SahilTech Studio • Sahil Kumar • Shahid Chowk, Chirkunda, Dhanbad, Jharkhand - 828202</p>
+      <div class="flex flex-wrap gap-5">
+        <a href="https://www.google.com/maps/search/?api=1&query=Shahid+Chowk+Chirkunda+Dhanbad+Jharkhand+828202" target="_blank" rel="noopener noreferrer" class="hover:text-white">Google Maps</a>
+        <a href="https://wa.me/918409884046" target="_blank" class="hover:text-white">WhatsApp</a>
+        <a href="mailto:sahilcoomar7@gmail.com" class="hover:text-white">sahilcoomar7@gmail.com</a>
+        <a href="https://github.com/sahilcoomar" target="_blank" class="hover:text-white">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts: Custom Cursor + Direct WhatsApp Redirect -->
+  <script>
+    // Custom Smooth Cursor Logic
+    const dot = document.getElementById('cursorDot');
+    const ring = document.getElementById('cursorRing');
+    let mouseX = 0, mouseY = 0;
+    let ringX = 0, ringY = 0;
+
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      document.addEventListener('mousemove', (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        dot.style.left = mouseX + 'px';
+        dot.style.top = mouseY + 'px';
+      });
+
+      function animateRing() {
+        ringX += (mouseX - ringX) * 0.18;
+        ringY += (mouseY - ringY) * 0.18;
+        ring.style.left = ringX + 'px';
+        ring.style.top = ringY + 'px';
+        requestAnimationFrame(animateRing);
+      }
+      animateRing();
+
+      const interactiveEls = document.querySelectorAll('a, button, input, textarea, select');
+      interactiveEls.forEach((el) => {
+        el.addEventListener('mouseenter', () => {
+          dot.classList.add('cursor-hover');
+          ring.classList.add('cursor-hover');
+        });
+        el.addEventListener('mouseleave', () => {
+          dot.classList.remove('cursor-hover');
+          ring.classList.remove('cursor-hover');
+        });
+      });
+    }
+
+    // Direct WhatsApp Redirect Form
+    document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const name = document.getElementById('clientName').value.trim();
+      const contact = document.getElementById('clientContact').value.trim();
+      const address = document.getElementById('clientAddress').value.trim();
+
+      const text = `Hi Sahil, mujhe Website / Software ke liye inquiry karni hai:\n\n` +
+                   `*Name:* ${name}\n` +
+                   `*Contact:* ${contact}\n` +
+                   `*Address:* ${address}`;
+
+      const whatsappURL = `https://wa.me/918409884046?text=${encodeURIComponent(text)}`;
+      window.location.href = whatsappURL;
+    });
+  </script>
+
+</body>
+</html>
